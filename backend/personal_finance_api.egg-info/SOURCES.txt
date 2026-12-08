@@ -9,6 +9,7 @@ app/api/routes/__init__.py
 app/api/routes/auth.py
 app/api/routes/health.py
 app/api/routes/receipts.py
+app/api/routes/transactions.py
 app/core/__init__.py
 app/core/config.py
 app/services/__init__.py
@@ -23,3 +24,4 @@ personal_finance_api.egg-info/SOURCES.txt
 personal_finance_api.egg-info/dependency_links.txt
 personal_finance_api.egg-info/requires.txt
 personal_finance_api.egg-info/top_level.txt
+tests/test_auth_platform.py
