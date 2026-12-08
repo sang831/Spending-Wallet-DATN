@@ -1,0 +1,19 @@
+[project]
+name = "personal-finance-api"
+version = "0.1.0"
+description = "API for a personal finance app with receipt OCR integration."
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn>=0.34,<1.0",
+  "python-multipart>=0.0.20,<1.0",
+  "python-dotenv>=1.0,<2.0",
+  "pydantic>=2.5,<3.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
